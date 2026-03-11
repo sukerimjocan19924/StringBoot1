@@ -60,3 +60,9 @@ SELECT * MEMBER [42000-232]
 2026-03-10 20:04:35.867343+09:00 jdbc[13]: exception
 org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * [*]member"; SQL statement:
 select * member [42000-232]
+2026-03-10 20:05:59.503273+09:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select *[*]member"; SQL statement:
+select *member [42000-232]
+2026-03-10 20:06:11.117828+09:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select *[*]MEMBER"; SQL statement:
+select *MEMBER [42000-232]

@@ -33,5 +33,10 @@ out/
 /nbdist/
 /.nb-gradle/
 
+# H2 DB 파일 무시
+/data/
+/.mv.db
+/.trace.db
+
 ### VS Code ###
 .vscode/
